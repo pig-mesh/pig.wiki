@@ -21,7 +21,7 @@ maven | 3.5+ | 特别强调 `settings.xml` server 节点不要配置任何代理
 ### 一、项目下载
 
 ```
-git clone https://https://github.com/pigxcloud/pig.git
+git clone https://github.com/pigxcloud/pig.git
 ```
 
 ### 二、配置本地hosts
