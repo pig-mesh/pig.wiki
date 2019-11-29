@@ -21,7 +21,7 @@ maven | 3.5+ | 特别强调 `settings.xml` server 节点不要配置任何代理
 ### 一、项目下载
 
 ```
-git clone https://gitee.com/log4j/pig.git
+git clone https://https://github.com/pigxcloud/pig.git
 ```
 
 ### 二、配置本地hosts
@@ -120,7 +120,7 @@ spring:
 - 项目下载
 
 ```
-git clone https://gitee.com/log4j/pig-ui.git
+git clone https://github.com/pigxcloud/pig-ui.git
 ```
 
 - 安装cnpm 代理
